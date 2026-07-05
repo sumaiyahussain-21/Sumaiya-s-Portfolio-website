@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects - Premium Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { dark: '#07070a', card: '#121217', primary: '#8b5cf6', primaryGlow: '#a855f7' }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #07070a; color: #ffffff; cursor: url('data:image/svg+xml;utf8,<svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg"><circle cx="6" cy="6" r="6" fill="%23a855f7"/></svg>') 6 6, auto; overflow-x: hidden; }
+        a, button, label { cursor: url('data:image/svg+xml;utf8,<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" fill="none" stroke="%23a855f7" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="%23a855f7"/></svg>') 12 12, pointer !important; }
+        .glass-card { background: rgba(18, 18, 23, 0.6); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.05); transition: all 0.4s ease; }
+        .glass-card:hover { border: 1px solid rgba(168, 85, 247, 0.4); transform: translateY(-5px); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 bg-dark/50 backdrop-blur-xl border-b border-white/5 top-0">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between h-20 items-center">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-purple-800 flex items-center justify-center"><div class="w-3 h-3 bg-white rounded-full"></div></div>
+                    <span class="text-xl font-bold text-white">Sumaiya<span class="text-white/50"> Hussain</span></span>
+                </a>
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="index.html" class="text-white/60 hover:text-white">Home</a>
+                    <a href="about.html" class="text-white/60 hover:text-white">About</a>
+                    <a href="skills.html" class="text-white/60 hover:text-white">Skills</a>
+                    <a href="projects.html" class="text-primaryGlow font-medium">Projects</a>
+                    <a href="contact.html" class="text-white/60 hover:text-white">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-12 px-6 max-w-7xl mx-auto text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">My Projects</h1>
+        <p class="text-white/50 max-w-xl mx-auto">Production-grade builds, responsive layouts, and modern front-end applications.</p>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                   <div class="w-full h-48 bg-white/5 rounded-2xl mb-4 border border-white/5 overflow-hidden flex items-center justify-center"><img src="/1765208086123.jpg"
+     alt="Project"
+     class="w-full h-full object-cover object-[center_top] transition duration-300 hover:scale-105"></div>
+                    <h3 class="text-xl font-bold text-white mb-2">E-Commerce Interface</h3>
+                    <p class="text-sm text-white/50">Fully optimized dynamic digital shopping layouts built via Tailwind utility classes.</p>
+                </div>
+                <div class="mt-4 flex gap-4"><a href="#" class="text-xs text-primaryGlow font-semibold">Live Demo →</a></div>
+            </div>
+            <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                     <div class="w-full h-48 bg-white/5 rounded-2xl mb-4 border border-white/5 overflow-hidden flex items-center justify-center"><img src="/images/Website Presentation Mockup PSD agrilivestock-1.jpg"
+     alt="Project"
+        class="w-full h-full object-cover object-[center_top]translate-y-8 transition duration-300 hover:scale-105"></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Agrilivestock website</h3>
+                    <p class="text-sm text-white/50">A modern, responsive website for a livestock management platform.</p>
+                </div>
+                <div class="mt-4 flex gap-4"><a href="#" class="text-xs text-primaryGlow font-semibold">Live Demo →</a></div>
+            </div>
+            <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="w-full h-48 bg-white/5 rounded-2xl mb-4 border border-white/5"><img src="images/variation 2.png"
+     alt="Project"
+        class="w-full h-full object-cover object-top transition duration-300 hover:scale-105"></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Premium SaaS Landing Page</h3>
+                    <p class="text-sm text-white/50">Glassmorphism component assemblies with extensive layout smoothness.</p>
+                </div>
+                <div class="mt-4 flex gap-4"><a href="#" class="text-xs text-primaryGlow font-semibold">Live Demo →</a></div>
+            </div>
+            <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="w-full h-48 bg-white/5 rounded-2xl mb-4 border border-white/5"><img src="images/screencapture-127-0-0-1-3002-home-html-2026-07-04-20_11_24.png"
+     alt="Project"
+        class="w-full h-full object-cover object-top transition duration-300 hover:scale-105"></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Personal Identity Portfolio</h3>
+                    <p class="text-sm text-white/50">Clean layout execution matching modern responsive standards perfectly.</p>
+                </div>
+                <div class="mt-4 flex gap-4"><a href="#" class="text-xs text-primaryGlow font-semibold">Live Demo →</a></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 py-12">
+        <div class="glass-card rounded-3xl p-8 border-l-4 border-primary">
+            <h2 class="text-2xl font-bold mb-4">Featured Highlight: Squirrel Fitness</h2>
+            <p class="text-white/70 mb-4 leading-relaxed">
+                A modern fitness application interface designed for optimal user experience. The project emphasizes responsive design, clean layouts, and interactive elements, all built using Tailwind CSS for maintainability and performance.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 text-xs rounded-full bg-white/5 border border-white/10">Tailwind CSS</span>
+                <span class="px-3 py-1 text-xs rounded-full bg-white/5 border border-white/10">HTML5 Semantic</span>
+                <span class="px-3 py-1 text-xs rounded-full bg-white/5 border border-white/10">Flexbox/Grid Layouts</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="px-6 py-2.5 rounded-full bg-primary text-white text-sm font-medium hover:bg-purple-600 transition-colors">GitHub Repository</a>
+                <a href="#" class="px-6 py-2.5 rounded-full bg-white/5 border border-white/10 text-white text-sm font-medium hover:bg-white/10 transition-colors">Live Production</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 py-12 mb-20">
+        <h2 class="text-2xl font-bold mb-6 text-center">Future Roadmap / Ideas</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="glass-card rounded-2xl p-6">
+                <h4 class="text-lg font-medium text-white mb-2">AI-Powered Design Generator</h4>
+                <p class="text-sm text-white/50">Prompt-based UI layouts structures builder prototyping integration.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+                <h4 class="text-lg font-medium text-white mb-2">Full Stack NextJS Application</h4>
+                <p class="text-sm text-white/50">Complex back-end dynamic route capabilities matching database solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/5 py-10 bg-dark">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+            <p class="text-white/40 text-sm">© 2026 sumaiya hussain,All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
